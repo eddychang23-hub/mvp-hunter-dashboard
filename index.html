@@ -952,7 +952,7 @@ byId('liveVoid').addEventListener('click',async()=>{
   let pin=null;
   try{pin=localStorage.getItem(liveControlPinKey)}catch{}
   if(!pin){
-    const entered=prompt('Enter your 6-digit dashboard control PIN (saved on this device):');
+    const entered=prompt('Enter your dashboard control PIN (saved on this device):');
     if(!entered)return;
     pin=entered.trim();
     if(!pin)return;
